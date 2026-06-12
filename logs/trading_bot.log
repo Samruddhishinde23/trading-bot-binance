@@ -1,0 +1,2 @@
+2026-06-12 17:46:28,111 - ERROR - Market Order Error: APIError(code=-2014): API-key format invalid.
+2026-06-12 17:46:40,266 - ERROR - Limit Order Error: APIError(code=-2014): API-key format invalid.
